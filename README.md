@@ -180,7 +180,7 @@ http://localhost:8081/swagger-ui/index.html
 ---
 
 ## 🏁 Final Status
-
+```
 ✔ CRUD APIs
 ✔ Role-based Access Control
 ✔ Filtering
@@ -188,7 +188,7 @@ http://localhost:8081/swagger-ui/index.html
 ✔ Search
 ✔ Dashboard Analytics
 ✔ Swagger Documentation
-
+```
 ---
 
 ## 👨‍💻 Author
